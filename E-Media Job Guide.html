@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>E-Media Job Guide | Land Jobs Faster</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary:#0f172a;
+      --secondary:#0ea5e9;
+      --accent:#22c55e;
+      --danger:#ef4444;
+      --bg:#020617;
+      --card:#020617;
+      --text:#e5e7eb;
+      --muted:#94a3b8;
+      --border:rgba(255,255,255,.08);
+    }
+
+    * {
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Inter',sans-serif;
+    }
+
+    body {
+      background:#020617;
+      color:var(--text);
+      line-height:1.7;
+    }
+
+    .container {
+      max-width:1150px;
+      margin:auto;
+      padding:60px 20px;
+    }
+
+    .hero {
+      text-align:center;
+      padding:80px 20px;
+    }
+
+    .badge {
+      display:inline-block;
+      padding:8px 16px;
+      background:rgba(14,165,233,.15);
+      color:var(--secondary);
+      border-radius:999px;
+      font-size:13px;
+      font-weight:600;
+      margin-bottom:20px;
+    }
+
+    h1 {
+      font-size:clamp(2.2rem,5vw,3.4rem);
+      font-weight:800;
+      margin-bottom:20px;
+    }
+
+    .highlight {
+      color:var(--secondary);
+    }
+
+    .hero p {
+      max-width:760px;
+      margin:0 auto 35px;
+      color:var(--muted);
+      font-size:18px;
+    }
+
+    .cta {
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      padding:18px 32px;
+      background:linear-gradient(135deg,var(--secondary),#38bdf8);
+      color:#020617;
+      border-radius:12px;
+      font-size:17px;
+      font-weight:700;
+      text-decoration:none;
+      transition:.3s;
+      box-shadow:0 15px 40px rgba(14,165,233,.35);
+      cursor:pointer;
+    }
+
+    .cta:hover {
+      transform:translateY(-2px);
+      box-shadow:0 20px 50px rgba(14,165,233,.5);
+    }
+
+    .price-box {
+      max-width:720px;
+      margin:80px auto;
+      text-align:center;
+      padding:55px 35px;
+      border-radius:22px;
+      background:linear-gradient(180deg,rgba(14,165,233,.12),rgba(255,255,255,.03));
+      border:1px solid rgba(14,165,233,.4);
+    }
+
+    .price {
+      font-size:46px;
+      font-weight:900;
+      margin:20px 0;
+      color:var(--accent);
+    }
+
+    .strike {
+      text-decoration:line-through;
+      color:var(--muted);
+      font-size:18px;
+    }
+
+    /* Loader */
+    #loader {
+      position:fixed;
+      inset:0;
+      background:var(--bg);
+      display:none;
+      align-items:center;
+      justify-content:center;
+      flex-direction:column;
+      z-index:9999;
+    }
+
+    .spinner {
+      width:64px;
+      height:64px;
+      border:6px solid rgba(255,255,255,.15);
+      border-top-color:var(--secondary);
+      border-radius:50%;
+      animation:spin 1s linear infinite;
+      margin-bottom:22px;
+    }
+
+    @keyframes spin { to { transform:rotate(360deg); } }
+
+    footer {
+      text-align:center;
+      padding:60px 20px;
+      color:var(--muted);
+      font-size:14px;
+    }
+
+    footer span {
+      color:var(--secondary);
+      font-weight:600;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HERO -->
+  <div class="hero container">
+    <div class="badge">E-Media Job Guide</div>
+    <h1>
+      Most Job Seekers Don’t Fail Because They’re <span class="highlight">Unqualified</span><br>
+      They Fail Because They’re <span class="highlight">Unprepared</span>
+    </h1>
+    <p>
+      This is not motivation.  
+      It’s a practical, recruiter-aligned system designed to help your applications
+      get noticed, followed up, and responded to.
+    
+  </div
+
+  <!-- PRICING / INSTANT ACCESS -->
+  <section id="pricing" class="container">
+    <div class="price-box">
+      <h3>What You Get With Instant Access</h3>
+
+      <p style="color:var(--muted);max-width:560px;margin:15px auto 35px;">
+        Professionally written, ATS-safe email templates that guide you through
+        every critical stage of the job application process.
+      </p>
+
+      <div style="text-align:left;max-width:600px;margin:0 auto;">
+
+        <div style="margin-bottom:28px;">
+          <strong>📩 Job Application Follow-Up Email</strong>
+          <p style="color:var(--muted);font-size:14px;">
+            Use this after applying to remind recruiters of your application
+            without sounding desperate or pushy.
+          </p>
+          <p style="font-size:13px;color:var(--accent);">
+            ✔ ATS-safe • ✔ Recruiter-approved • ✔ Professional tone
+          </p>
+        </div>
+
+        <div style="margin-bottom:28px;">
+          <strong>🤝 Interview Thank-You Email</strong>
+          <p style="color:var(--muted);font-size:14px;">
+            Sent immediately after interviews to reinforce interest and leave
+            a strong final impression.
+          </p>
+          <p style="font-size:13px;color:var(--accent);">
+            ✔ Reinforces hiring decision • ✔ Builds recall
+          </p>
+        </div>
+
+        <div style="margin-bottom:28px;">
+          <strong>✅ Job Offer Acceptance Email</strong>
+          <p style="color:var(--muted);font-size:14px;">
+            A clean, mistake-free acceptance email that confirms professionalism,
+            role clarity, and start date.
+          </p>
+          <p style="font-size:13px;color:var(--accent);">
+            ✔ Corporate-ready • ✔ No negotiation errors
+          </p>
+        </div>
+
+        <div style="margin-bottom:35px;">
+          <strong>🎯 Cold Job Inquiry Email</strong>
+          <p style="color:var(--muted);font-size:14px;">
+            Used to reach companies even when no vacancy is advertised,
+            unlocking opportunities others never see.
+          </p>
+          <p style="font-size:13px;color:var(--accent);">
+            ✔ High-response format • ✔ Opportunity-focused
+          </p>
+        </div>
+
+      </div>
+
+      <p class="strike">Standard Rate: $30</p>
+      <div class="price">$–Accessible price</div>
+  <p style="margin-bottom:30px;color:var(--muted);">
+        Priced low on purpose, so lack of money doesn’t keep you unemployed.
+      </p>
+      <p style="margin:25px 0;color:var(--muted);font-size:15px;">
+        These are not examples or theory.  
+        They are <strong>plug-and-play templates</strong> you can copy, edit,
+        and send immediately.
+      </p>
+
+      <button class="cta" onclick="startAccess()">Get Instant Access</button>
+
+      <p style="margin-top:18px;font-size:13px;color:var(--muted);">
+        One-time payment • Instant access • No subscription
+      </p>
+    </div>
+  </section>
+
+  <!-- Loader -->
+  <div id="loader">
+    <div class="spinner"></div>
+    <p style="color:var(--muted);font-size:15px;">
+      Redirecting to secure access…
+    </p>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    © <span>E-Media</span> Job Guide — Built for clarity, not false hope.
+  </footer>
+
+  <script>
+    function startAccess() {
+      const redirectURL = "https://mtechconsult.github.io/E-Media-Guide-/"; // <-- Replace with your target page
+      document.getElementById('loader').style.display = 'flex';
+      setTimeout(() => {
+        window.location.href = redirectURL;
+      }, 2000); // 2-second loader before redirect
+    }
+  </script>
+
+</body>
+</html>
